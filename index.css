@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f4e4bc;
+  color: #5d4037;
+  font-family: "IM Fell English", serif;
+  overflow-x: hidden;
+}
+.antique-texture {
+  background-image: url("https://www.transparenttextures.com/patterns/parchment.png");
+}
+.land-stroke {
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
